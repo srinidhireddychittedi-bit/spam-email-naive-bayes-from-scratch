@@ -1,0 +1,20 @@
+{
+  "dataset_size": 16,
+  "train_size": 13,
+  "test_size": 3,
+  "class_distribution": {
+    "ham": 8,
+    "spam": 8
+  },
+  "vocabulary_size": 58,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "confusion_matrix": {
+    "TP": 2,
+    "FP": 0,
+    "FN": 0,
+    "TN": 1
+  }
+}
